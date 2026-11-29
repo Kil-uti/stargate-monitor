@@ -1,10 +1,64 @@
 {
-  "generated_utc": "2026-11-26T23:36:30.307761+00:00",
-  "generated_at_et": "2026-11-26T18:36:30.307932-05:00",
+  "generated_utc": "2026-11-29T23:51:11.569728+00:00",
+  "generated_at_et": "2026-11-29T18:51:11.569891-05:00",
   "total": 70,
-  "relevant": 33,
-  "filtered": 37,
+  "relevant": 27,
+  "filtered": 43,
   "articles": [
+    {
+      "source": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
     {
       "source": "TechCrunch AI",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -132,238 +186,184 @@
       "reason": "No relevant keywords"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Even the best AI agents struggle with everyday life",
-      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "published": "Tue, 24 Nov 2026 21:33:29 +0000",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "relevant": "False",
-      "reason": "No relevant keywords"
+      "source": "Data Center Dynamics",
+      "title": "CloudPe launches cloud region in Noida, India",
+      "link": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
+      "published": "Sun, 29 Nov 2026 18:00:33 +0000",
+      "summary": "Hosted in Yotta's data center",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "published": "Tue, 24 Nov 2026 21:32:38 +0000",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "relevant": "False",
-      "reason": "No relevant keywords"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "published": "Tue, 24 Nov 2026 21:19:52 +0000",
-      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-      "relevant": "False",
-      "reason": "No relevant keywords"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "published": "Tue, 24 Nov 2026 18:30:42 +0000",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "relevant": "False",
-      "reason": "No relevant keywords"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "published": "Tue, 24 Nov 2026 18:02:59 +0000",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-      "relevant": "False",
-      "reason": "No relevant keywords"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "published": "Tue, 24 Nov 2026 17:00:00 +0000",
-      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
+      "source": "Data Center Dynamics",
+      "title": "Telco Play launches standalone 5G network in Poland",
+      "link": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
+      "published": "Sun, 29 Nov 2026 12:00:43 +0000",
+      "summary": "The network is now operational in the Polish cities of Warsaw, Białystok, and Łódź",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Nvidia backs startup developing chiller-free data center cooling system",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-backs-startup-developing-chiller-free-data-center-cooling-system/",
-      "published": "Thu, 26 Nov 2026 17:07:51 +0000",
-      "summary": "Y Combinator venture Madrone secures $500k seed funding",
+      "title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+      "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
       "relevant": "True",
       "reason": "Infrastructure mention"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "500MW data center project planned outside San Diego, California",
-      "link": "https://www.datacenterdynamics.com/en/news/500mw-data-center-project-planned-outside-san-diego-california/",
-      "published": "Thu, 26 Nov 2026 17:03:28 +0000",
-      "summary": "Spanish renewable firm Ignis behind project",
+      "title": "Construction begins on AI data center for Leipzig University, Germany",
+      "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "published": "Sat, 28 Nov 2026 18:00:42 +0000",
+      "summary": "Facility being constructed at Alte Messe",
       "relevant": "True",
       "reason": "Infrastructure mention"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Modern data center cooling",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/modern-data-center-cooling/",
-      "published": "Thu, 26 Nov 2026 16:20:41 +0000",
-      "summary": "Everything you need to know about liquid cooling",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sponsored: From pipeline to power: what will determine which data centre projects get built?",
-      "link": "https://www.datacenterdynamics.com/en/opinions/from-pipeline-to-power-what-will-determine-which-data-centre-projects-get-built/",
-      "published": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "summary": "The data centre pipeline is booming, but proposed capacity does not automatically translate into electricity demand. Understanding which projects are credible, and which can realistically secure power, is becoming essential",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "KT Cloud signs 60MW lease at data center in Ansan, South Korea",
-      "link": "https://www.datacenterdynamics.com/en/news/kt-cloud-signs-60mw-lease-at-data-center-in-ansan-south-korea/",
-      "published": "Thu, 26 Nov 2026 15:00:41 +0000",
-      "summary": "Data center being developed by Keppel Ltd",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "RBC Signals secures $10m investment from national security-focused private investor",
-      "link": "https://www.datacenterdynamics.com/en/news/rbc-signals-secures-10m-investment-from-national-security-focused-private-investor/",
-      "published": "Thu, 26 Nov 2026 15:00:41 +0000",
-      "summary": "Funds will be used to grow RBC’s government services and bring new products to market",
+      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
+      "link": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+      "published": "Sat, 28 Nov 2026 16:00:00 +0000",
+      "summary": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "University of Augsburg breaks ground on data center at Augsburg Innovation Park, Germany",
-      "link": "https://www.datacenterdynamics.com/en/news/university-of-augsburg-breaks-ground-on-new-data-center-at-augsburg-innovation-park-germany/",
-      "published": "Thu, 26 Nov 2026 14:50:00 +0000",
-      "summary": "Scheduled for completion in 2029",
+      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "link": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+      "published": "Sat, 28 Nov 2026 12:00:47 +0000",
+      "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
       "relevant": "True",
       "reason": "Infrastructure mention"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Pennsylvania police arrest suspects over threats to Olyphant council after controversial data center vote",
-      "link": "https://www.datacenterdynamics.com/en/news/pennsylvania-police-arrest-suspects-over-threats-to-olyphant-council-after-controversial-data-center-vote/",
-      "published": "Thu, 26 Nov 2026 14:49:01 +0000",
-      "summary": "Threats tied to a up to 1GW project in Lackawanna County",
+      "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+      "link": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
+      "published": "Sat, 28 Nov 2026 11:00:27 +0000",
+      "summary": "The infrastructure layer nobody measures until it fails",
       "relevant": "True",
       "reason": "Infrastructure mention"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Prologis sells industrial facility to Fluidstack for data center in Pennsylvania",
-      "link": "https://www.datacenterdynamics.com/en/news/prologis-sells-industrial-facility-to-fluidstack-for-data-center-in-pennsylvania/",
-      "published": "Thu, 26 Nov 2026 14:30:36 +0000",
-      "summary": "Property sold for $162.9m",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia in wake of new Dep’t of Commerce export rule - report",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/",
-      "published": "Thu, 26 Nov 2026 14:17:50 +0000",
-      "summary": "Unclear how long the pause will last for",
+      "title": "Spain's NxN acquires hosting and services firm Occentus Networks",
+      "link": "https://www.datacenterdynamics.com/en/news/spains-nxn-acquires-hosting-and-services-firm-occentus-networks/",
+      "published": "Sat, 28 Nov 2026 08:00:29 +0000",
+      "summary": "Acquisition brings in ten professionals, including founders Lucía Mundina and Daniel Rodríguez",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Etix launches 23MW data center in Bangkok, Thailand",
-      "link": "https://www.datacenterdynamics.com/en/news/etix-launches-23mw-data-center-in-bangkok-thailand/",
-      "published": "Thu, 26 Nov 2026 12:51:43 +0000",
-      "summary": "Company's second facility in the Thai capital",
+      "title": "Sponsored: When batteries fail, can data centers contain the fire?",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
+      "published": "Sat, 28 Nov 2026 08:00:00 +0000",
+      "summary": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
       "relevant": "True",
       "reason": "Infrastructure mention"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Tecto announces TREC1, its first data center in Recife, Brazil",
-      "link": "https://www.datacenterdynamics.com/en/news/tecto-announces-trec1-its-first-data-center-in-recife-and-connects-pernambuco-to-its-operations-in-fortaleza/",
-      "published": "Thu, 26 Nov 2026 12:47:36 +0000",
-      "summary": "The facility will have an initial capacity of 1MW, scalable up to 6MW",
+      "title": "Built different: Inside TRG’s homegrown data center business",
+      "link": "https://www.datacenterdynamics.com/en/analysis/trg-data-center-houston-atlanta/",
+      "published": "Fri, 27 Nov 2026 17:16:00 +0000",
+      "summary": "From a family-run hosting business in Atlanta to a growing data center operator in Houston",
       "relevant": "True",
       "reason": "Infrastructure mention"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "India's state-owned natural gas company seeks investment partner for data center project",
-      "link": "https://www.datacenterdynamics.com/en/news/indias-state-owned-natural-gas-company-seeks-investment-partner-for-data-center-project/",
-      "published": "Thu, 26 Nov 2026 12:45:09 +0000",
-      "summary": "Company aims to develop 5MW+ facility at compressor station in Faridabad, Haryana",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
+      "title": "Datlantis pitches underwater data centers powered by offshore wind",
+      "link": "https://www.datacenterdynamics.com/en/news/datlantis-pitches-underwater-data-centers-powered-by-offshore-wind/",
+      "published": "Fri, 27 Nov 2026 16:29:32 +0000",
+      "summary": "Elsewhere, Russia prepares to send floating data center to the Antarctic",
+      "relevant": "False",
+      "reason": "Filtered: atlantis"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "IQM to deliver Radiance R3 quantum computer to QAI data center in South Korea",
-      "link": "https://www.datacenterdynamics.com/en/news/iqm-to-deliver-radiance-r3-quantum-computer-to-qai-data-center-in-south-korea/",
-      "published": "Thu, 26 Nov 2026 12:41:51 +0000",
-      "summary": "System to be delivered by end of 2027",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Compass could pause $380m ABS transaction due to investor rout after outage - report",
-      "link": "https://www.datacenterdynamics.com/en/news/compass-could-pause-380m-abs-transaction-due-to-investor-rout-after-outage-report/",
-      "published": "Thu, 26 Nov 2026 12:38:57 +0000",
-      "summary": "The developer could push the transaction to 2027",
+      "title": "Prysmian cable-laying ship supports Med Emre vessel in rescue off coast of Ibiza",
+      "link": "https://www.datacenterdynamics.com/en/news/prysmian-cable-laying-ship-supports-med-emre-vessel-in-rescue-off-coast-of-ibiza/",
+      "published": "Fri, 27 Nov 2026 16:18:29 +0000",
+      "summary": "The company said that its Monna Lisa vessel was used in efforts to rescue the crew onboard the Med Emre",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "8,208 GPUs deployed by Sharon AI for ESDS Software Solution in Australia",
-      "link": "https://www.datacenterdynamics.com/en/news/8208-gpus-deployed-by-sharon-ai-for-esds-software-solution-in-australia/",
-      "published": "Thu, 26 Nov 2026 12:33:07 +0000",
-      "summary": "Contract was signed earlier this year",
+      "title": "Abundant Mines plans landfill-powered Bitcoin mine near Mexico City",
+      "link": "https://www.datacenterdynamics.com/en/news/abundant-mines-plans-landfill-powered-bitcoin-mine-near-mexico-city/",
+      "published": "Fri, 27 Nov 2026 16:09:38 +0000",
+      "summary": "Project backed by CH4, more Latin landfills targeted",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Vertiv expands 800VDC power portfolio for AI data center market",
-      "link": "https://www.datacenterdynamics.com/en/news/vertiv-expands-800vdc-power-portfolio-for-ai-data-center-market/",
-      "published": "Thu, 26 Nov 2026 12:28:40 +0000",
-      "summary": "Adds systems for AI compute pods and data halls, alongside new solid-state transformer",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Fortitude Capital plans 202MW AI data center campus in Sines, Portugal",
-      "link": "https://www.datacenterdynamics.com/en/news/fortitude-capital-plans-a-202-mw-ai-campus-in-sines/",
-      "published": "Thu, 26 Nov 2026 12:25:00 +0000",
-      "summary": "Fortitude Capital expands investment activities to include digital infrastructure",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege",
-      "link": "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/",
-      "published": "Thu, 26 Nov 2026 12:17:06 +0000",
-      "summary": "Commerce Dep’t lawyer reportedly told chipmaker rejection of deal would have “consequences” he “cannot predict”",
+      "title": "Sponsored: Beyond uptime: How industrial power disturbances disrupt production",
+      "link": "https://www.datacenterdynamics.com/en/opinions/beyond-uptime-how-industrial-power-disturbances-disrupt-production/",
+      "published": "Fri, 27 Nov 2026 16:00:00 +0000",
+      "summary": "A power anomaly triggers a chain reaction that freezes production lines. Stopping the cascade starts with identifying what standard defences miss",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "NZ energy firm Meridian invests in Datagrid",
-      "link": "https://www.datacenterdynamics.com/en/news/nz-energy-firm-meridian-invests-in-datagrid/",
-      "published": "Thu, 26 Nov 2026 12:10:37 +0000",
-      "summary": "Follows investment by Mercury over the summer",
+      "title": "BAIT plans 100 cell towers to expand Altán's network in Mexico",
+      "link": "https://www.datacenterdynamics.com/en/news/bait-will-build-100-radio-bases-to-expand-the-altan-network/",
+      "published": "Fri, 27 Nov 2026 16:00:00 +0000",
+      "summary": "BAIT will no longer be merely a customer of the wholesale network but help build it",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "The silicone advantage: why next-gen data centers need a breathable skin",
+      "link": "https://www.datacenterdynamics.com/en/opinions/the-silicone-advantage-why-next-gen-data-centers-need-a-breathable-skin/",
+      "published": "Fri, 27 Nov 2026 15:30:35 +0000",
+      "summary": "And how silicone can shield construction schedule from seasonal weather disruptions",
       "relevant": "True",
       "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Hyperscale data center solutions for confident decommissioning",
+      "link": "https://www.datacenterdynamics.com/en/whitepapers/hyperscale-data-center-solutions-for-confident-decommissioning/",
+      "published": "Fri, 27 Nov 2026 15:29:16 +0000",
+      "summary": "Safe, secure, and seamless",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+      "link": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+      "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+      "summary": "Chipsets already testing with Ericsson amid AI-enabled wearables pivot",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Nexus DC files to build two data center buildings at site in Hubbard, Texas",
+      "link": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
+      "published": "Fri, 27 Nov 2026 14:30:41 +0000",
+      "summary": "Adds to two other data center buildings it is planning to construct on the site",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Rackspace winds down Spot cloud service after security incident",
+      "link": "https://www.datacenterdynamics.com/en/news/rackspace-winds-down-spot-cloud-service-after-security-incident/",
+      "published": "Fri, 27 Nov 2026 14:20:29 +0000",
+      "summary": "Service will be shutdown on December 8",
+      "relevant": "False",
+      "reason": "No relevant keywords"
     },
     {
       "source": "Utility Dive",
@@ -452,15 +452,6 @@
       "link": "https://www.utilitydive.com/news/new-jersey-utilities-have-less-than-a-year-to-implement-virtual-power-plant/875482/",
       "published": "Mon, 23 Nov 2026 11:15:34 -0500",
       "summary": "Data from the two-year interim version of PowerUp NJ will inform the development of a long-term, open-access virtual power plant tariff, state utility regulators said on Nov. 12.",
-      "relevant": "True",
-      "reason": "AI + Energy nexus"
-    },
-    {
-      "source": "World Nuclear News",
-      "title": "Industry urges nuclear recognition in COP31's 35-by-35 pledge",
-      "link": "https://www.world-nuclear-news.org/articles/industry-urges-nuclear-recognition-in-cop31s-35-by-35-pledge",
-      "published": "Fri, 13 Nov 2026 12:51:20 GMT",
-      "summary": "The role that nuclear can play in achieving the COP31 summit's pledge to increase electricity to 35% of energy demand by 2035 should be acknowledged, industry leaders have said, with nuclear construction at a 40-year high. &nbsp;",
       "relevant": "True",
       "reason": "AI + Energy nexus"
     },
@@ -632,6 +623,15 @@
       "link": "https://www.world-nuclear-news.org/articles/additional-partners-join-nuclear-powered-lng-ship-project",
       "published": "Thu, 26 Nov 2026 12:51:40 GMT",
       "summary": "A day after signing a two-way memorandum of understanding with Samsung Heavy Industries, Tesser Atomics announced it has entered into a four-way MoU with Samsung Heavy Industries, DNV and NTNU for its nuclear-powered liquefied natural gas carrier demonstration project. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Tianwan moves step closer to becoming world's biggest nuclear power plant",
+      "link": "https://www.world-nuclear-news.org/articles/Tianwan-moving-step-closer-becoming-worlds-biggest-nuclear-power-plant",
+      "published": "Thu, 26 Nov 2026 14:33:38 GMT",
+      "summary": "Hot tests have been completed and the initial fuel load delivered for Tianwan unit 8. When all eight units at the site in China are up and running it will become the world's largest nuclear power plant. &nbsp;",
       "relevant": "False",
       "reason": "No relevant keywords"
     }
