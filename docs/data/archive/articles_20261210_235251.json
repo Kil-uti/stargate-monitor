@@ -1,0 +1,639 @@
+{
+  "generated_utc": "2026-12-10T23:52:51.690389+00:00",
+  "generated_at_et": "2026-12-10T18:52:51.690570-05:00",
+  "total": 70,
+  "relevant": 25,
+  "filtered": 45,
+  "articles": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "published": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "published": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "published": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "published": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "published": "Thu, 10 Dec 2026 15:20:13 +0000",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "Thu, 10 Dec 2026 02:00:00 +0000",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published": "Wed, 09 Dec 2026 22:19:32 +0000",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published": "Wed, 09 Dec 2026 21:48:56 +0000",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "published": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "published": "Wed, 09 Dec 2026 20:53:13 +0000",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published": "Wed, 09 Dec 2026 20:04:30 +0000",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "published": "Wed, 09 Dec 2026 19:00:00 +0000",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "published": "Wed, 09 Dec 2026 17:50:19 +0000",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "published": "Wed, 09 Dec 2026 17:47:47 +0000",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "EdgeConneX plans Finnish data center campus in Vaasa",
+      "link": "https://www.datacenterdynamics.com/en/news/edgeconnex-plans-finnish-data-center-campus-in-vaasa/",
+      "published": "Thu, 10 Dec 2026 16:59:14 +0000",
+      "summary": "Ground broken, first phase due online in 2028",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Scotland opens consultation on rules to limit large-scale data centers",
+      "link": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/",
+      "published": "Thu, 10 Dec 2026 16:54:14 +0000",
+      "summary": "Could cost economy billions, data center boss warns",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "UAE AI cloud Aleria switches to Vast Data AI OS",
+      "link": "https://www.datacenterdynamics.com/en/news/uae-ai-cloud-aleria-switches-to-vast-data-ai-os/",
+      "published": "Thu, 10 Dec 2026 16:46:52 +0000",
+      "summary": "Company is switching over to the operating system",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "South African regulator approves MTN Group's $2.2bn IHS Towers deal",
+      "link": "https://www.datacenterdynamics.com/en/news/south-african-regulator-approves-mtn-groups-22bn-ihs-towers-deal/",
+      "published": "Thu, 10 Dec 2026 16:19:54 +0000",
+      "summary": "The deal will see MTN Group acquire the 75 percent stake in IHS that it doesn't own",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "AirJoule installs waste heat-to-water system at Data4 data center near Paris",
+      "link": "https://www.datacenterdynamics.com/en/news/airjoule-installs-waste-heat-to-water-system-at-data4-data-center-near-paris/",
+      "published": "Thu, 10 Dec 2026 16:14:00 +0000",
+      "summary": "First time the system has been deployed in a live commercial data center",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Municipal authorities in Gießen, Germany, announce plans for data center land sale",
+      "link": "https://www.datacenterdynamics.com/en/news/municipal-authorities-in-gie%C3%9Fen-germany-announce-plans-for-data-center-land-sale/",
+      "published": "Thu, 10 Dec 2026 16:10:16 +0000",
+      "summary": "The city in the state of Hesse plans to sell multiple plots of land to facilitate a new data center development",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod",
+      "link": "https://www.datacenterdynamics.com/en/news/amd-reshuffles-leadership-elevates-rocm-lead-anush-while-mcnamara-gets-data-center-nod/",
+      "published": "Thu, 10 Dec 2026 16:05:51 +0000",
+      "summary": "Rejig in place to push ‘next phase of growth’",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Nscale to develop data center project at North Sea Energy Park in Norway",
+      "link": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
+      "published": "Thu, 10 Dec 2026 13:51:28 +0000",
+      "summary": "Neocloud has signed on to get the rights to the planned data center project",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "SCX.ai to deploy sovereign AI compute node in Melbourne, Australia",
+      "link": "https://www.datacenterdynamics.com/en/news/scxai-to-deploy-sovereign-ai-compute-node-in-melbourne-australia/",
+      "published": "Thu, 10 Dec 2026 12:33:32 +0000",
+      "summary": "Is the company's second deployment",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "IQM Quantum Computers raises $89.5m from institutional investors",
+      "link": "https://www.datacenterdynamics.com/en/news/iqm-quantum-computers-raises-895m-from-institutional-investors/",
+      "published": "Thu, 10 Dec 2026 12:18:24 +0000",
+      "summary": "Funds raised through share placement on Nasdaq Helsinki",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Australian gov't pledges $9.5m to support Telstra upgrades across Tasmania",
+      "link": "https://www.datacenterdynamics.com/en/news/australian-govt-pledges-95m-to-support-telstra-upgrades-across-tasmania/",
+      "published": "Thu, 10 Dec 2026 12:12:58 +0000",
+      "summary": "Will cover 14 projects in total",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+      "link": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+      "published": "Thu, 10 Dec 2026 11:41:08 +0000",
+      "summary": "Numbers did not include training",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "GoMining pays $7m for 17MW Texas data center",
+      "link": "https://www.datacenterdynamics.com/en/news/gomining-pays-7m-for-17mw-texas-data-center/",
+      "published": "Thu, 10 Dec 2026 11:32:38 +0000",
+      "summary": "Company's first self-owned data center",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+      "link": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+      "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+      "summary": "Equity round led by CIV",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
+      "link": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+      "published": "Thu, 10 Dec 2026 10:58:50 +0000",
+      "summary": "The largest concentration of transmission connection dates is in 2037",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: Huawei chronicles 30 years of wireless innovation in a documentary for the first time",
+      "link": "https://www.datacenterdynamics.com/en/product-news/huawei-chronicles-30-years-of-wireless-innovation-in-a-documentary-for-the-first-time/",
+      "published": "Thu, 10 Dec 2026 10:52:00 +0000",
+      "summary": "Huawei officially launches new documentary series, Signals of Change, set to broadcast worldwide",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
+      "link": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+      "published": "Thu, 10 Dec 2026 10:27:00 +0000",
+      "summary": "Neocloud's IPO also delayed",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Ericsson, Orange Spain advance AI RAN over carrier's live 5G network",
+      "link": "https://www.datacenterdynamics.com/en/news/ericsson-orange-spain-advance-ai-ran-over-carriers-live-5g-network/",
+      "published": "Thu, 10 Dec 2026 10:25:26 +0000",
+      "summary": "The technology analyzes radio conditions in real time and predicts the most appropriate transmission parameters",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Meta vows off NDAs for data center projects",
+      "link": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/",
+      "published": "Thu, 10 Dec 2026 10:07:40 +0000",
+      "summary": "Follows suit of fellow hyperscalers",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: Fiber can’t be an afterthought for AI data centers",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/fiber-cant-be-an-afterthought-for-ai-data-centers/",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "summary": "AFL's Keith Sullivan explains why cabling has become one of the hardest parts of an AI build to get right",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "‘The most detailed utility data ever made public’ could change everything",
+      "link": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
+      "published": "Thu, 10 Dec 2026 12:00:00 -0500",
+      "summary": "Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it&rsquo;s also&nbsp;a powerful tool of public scrutiny and potentially a threat to their profits.",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "The AP1000 Is ready. No one wants to go first after Vogtle.",
+      "link": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
+      "published": "Thu, 10 Dec 2026 10:47:45 -0500",
+      "summary": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes&nbsp;Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
+      "link": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
+      "published": "Thu, 10 Dec 2026 09:42:49 -0500",
+      "summary": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
+      "link": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
+      "published": "Wed, 09 Dec 2026 12:38:30 -0500",
+      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "Massachusetts municipal VPP adds another battery option",
+      "link": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
+      "published": "Wed, 09 Dec 2026 10:59:39 -0500",
+      "summary": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+      "link": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
+      "published": "Wed, 09 Dec 2026 09:57:14 -0500",
+      "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "Competition could save Texas ratepayers up to $22B on transmission",
+      "link": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650/",
+      "published": "Wed, 09 Dec 2026 08:26:24 -0500",
+      "summary": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
+      "link": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/",
+      "published": "Tue, 08 Dec 2026 12:57:28 -0500",
+      "summary": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase&rsquo;s CEO sees a durable VPP opportunity.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+      "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+      "published": "Tue, 08 Dec 2026 12:34:46 -0500",
+      "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "Utility Dive",
+      "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+      "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+      "published": "Tue, 08 Dec 2026 11:42:00 -0500",
+      "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Canada sets new net-zero agenda",
+      "link": "https://www.world-nuclear-news.org/articles/canada-sets-new-net-zero-agenda",
+      "published": "Fri, 04 Dec 2026 15:11:44 GMT",
+      "summary": "Prime Minister Mark Carney said Canada will not meet its 2030 emissions targets and must take a new, positive approach to climate action to build a competitive, net-zero economy by 2050. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Construction of pilot Elena-AM microreactor 'under way'",
+      "link": "https://www.world-nuclear-news.org/articles/construction-of-pilot-elena-am-microreactor-under-way",
+      "published": "Fri, 27 Nov 2026 09:14:56 GMT",
+      "summary": "The&nbsp;Strategy for the Development of the Arctic Zone of the Russian Federation and Ensuring National Security in the Arctic says that construction is under way on a pilot Elena-AM microreactor. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Construction milestones reached at fourth Zhangzhou unit",
+      "link": "https://www.world-nuclear-news.org/articles/construction-milestones-reached-at-fourth-zhangzhou-unit",
+      "published": "Fri, 27 Nov 2026 12:23:22 GMT",
+      "summary": "The inner safety dome has been installed on the containment building of unit 4 at the Zhangzhou nuclear power plant, the fourth of six Hualong One (HPR1000) reactors planned for the site in China's Fujian province. The milestone comes six days after the third and final steam generator was moved into position at the unit. &nbsp;",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Polish city of Łódź to consider SMR deployment",
+      "link": "https://www.world-nuclear-news.org/articles/polish-city-of-lodz-to-consider-smr-deployment",
+      "published": "Mon, 30 Nov 2026 14:54:47 GMT",
+      "summary": "The City of Ł&oacute;dź has signed a letter of intent with Orlen Synthos Green Energy to assess the potential deployment of up to four BWRX-300 small modular reactors in the city in central Poland. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Milestone submissions for Bruce C project",
+      "link": "https://www.world-nuclear-news.org/articles/milestone-submissions-for-bruce-c-project",
+      "published": "Mon, 30 Nov 2026 15:18:35 GMT",
+      "summary": "Bruce Power has submitted a Project Impact Statement and Licence to Prepare Site Application for the Bruce C project, the next step in the federally integrated Impact Assessment process to build up to 4,800 MW of new nuclear capacity at the site in Ontario. &nbsp;",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Palisades enters cold shutdown on road to restart",
+      "link": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
+      "published": "Mon, 30 Nov 2026 15:51:43 GMT",
+      "summary": "With fuel loading completed and the reactor head reassembled, the Palisades Nuclear Power Plant is now in Cold Shutdown, Holtec International has announced. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "INL to support Bluecore reactor testing and development",
+      "link": "https://www.world-nuclear-news.org/articles/inl-to-support-bluecore-reactor-testing-development",
+      "published": "Tue, 01 Dec 2026 14:16:14 GMT",
+      "summary": "California-based maritime nuclear energy system developer Bluecore Energy has announced a partnership with the US Department of Energy's Idaho National Laboratory to test its reactor and work toward a criticality demonstration. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Seventh unit at Tianwan site commissioned",
+      "link": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+      "published": "Tue, 01 Dec 2026 14:46:52 GMT",
+      "summary": "Unit 7 at the Tianwan nuclear power plant in China's Jiangsu province has entered commercial operation, having successfully completed a 100-hour test run at full power, China National Nuclear Corporation announced. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "First criticality for Indian plant",
+      "link": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
+      "published": "Tue, 01 Dec 2026 15:35:29 GMT",
+      "summary": "Rajasthan Atomic Power Project unit 8 has achieved first criticality and is expected to be in commercial operation within the next few months. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Concreting completed for Paks II unit's foundation",
+      "link": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
+      "published": "Wed, 02 Dec 2026 09:16:40 GMT",
+      "summary": "The concreting of the foundation slab for the first new unit at the Paks II nuclear power plant in Hungary has been completed. It comes as the Hungarian government continues to review the project. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Main control room ready for use at Xudabao 1",
+      "link": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
+      "published": "Wed, 02 Dec 2026 09:57:21 GMT",
+      "summary": "The main control room and its auxiliary facilities at unit 1 of the Xudabao nuclear power plant in Liaoning Province have been fully installed, and related equipment is functioning normally and operating well, China National Nuclear Corporation announced. &nbsp;",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "KHNP aims to cut SMR construction time with composite structure",
+      "link": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
+      "published": "Wed, 02 Dec 2026 11:15:27 GMT",
+      "summary": "Korea Hydro &amp; Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%. &nbsp;",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+      "link": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+      "published": "Thu, 03 Dec 2026 09:01:21 GMT",
+      "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+      "link": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+      "published": "Thu, 03 Dec 2026 14:44:06 GMT",
+      "summary": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced Nuclear Pipeline scheme. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Second San'ao unit achieves first criticality",
+      "link": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+      "published": "Thu, 03 Dec 2026 15:41:16 GMT",
+      "summary": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced. &nbsp;",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Korea signs first international export of NTD technology",
+      "link": "https://www.world-nuclear-news.org/articles/korea-signs-first-international-export-of-ntd-technology",
+      "published": "Fri, 04 Dec 2026 15:12:28 GMT",
+      "summary": "The Jordan Atomic Energy Commission, the Korea Atomic Energy Research Institute, and FNC Technology Company have signed a contract for the design, supply, installation, and commissioning of a neutron transmutation doping facility at the Jordan Research and Training Reactor, a 5 MWt multipurpose research reactor. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Nuclear-powered icebreaker Leningrad launched",
+      "link": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
+      "published": "Mon, 07 Dec 2026 12:28:57 GMT",
+      "summary": "The sixth of Russia's nuclear-powered Project 22220 icebreakers, the Leningrad, has been officially launched. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Kaleidos microreactor to start up at test bed 'in days'",
+      "link": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+      "published": "Mon, 07 Dec 2026 15:36:33 GMT",
+      "summary": "Radiant says it is set to become the first microreactor company to test a fully fuelled, commercial-scale microreactor at Idaho National Laboratory's DOME facility after receiving start-up authorisation from the US Department of Energy - and criticality is expected soon. &nbsp;",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+      "link": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
+      "published": "Mon, 07 Dec 2026 16:18:20 GMT",
+      "summary": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor. &nbsp;",
+      "relevant": "True",
+      "reason": "AI + Energy nexus"
+    },
+    {
+      "source": "World Nuclear News",
+      "title": "Work begins for Russian Far East's first large nuclear power plant",
+      "link": "https://www.world-nuclear-news.org/articles/work-begins-for-russias-far-easts-first-large-nuclear-power-plant",
+      "published": "Tue, 08 Dec 2026 12:13:26 GMT",
+      "summary": "Site preparation works have begun for the construction and assembly base for the Primorskaya nuclear power plant, which will be the first large-capacity plant in Russia's Far East. &nbsp;",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    }
+  ]
+}
