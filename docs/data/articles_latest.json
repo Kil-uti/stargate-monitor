@@ -1,10 +1,28 @@
 {
-  "generated_utc": "2026-12-17T23:27:27.117596+00:00",
-  "generated_at_et": "2026-12-17T18:27:27.117812-05:00",
+  "generated_utc": "2026-12-18T11:01:07.880282+00:00",
+  "generated_at_et": "2026-12-18T06:01:07.880439-05:00",
   "total": 70,
-  "relevant": 23,
-  "filtered": 47,
+  "relevant": 22,
+  "filtered": 48,
   "articles": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "relevant": "False",
+      "reason": "No relevant keywords"
+    },
     {
       "source": "TechCrunch AI",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -97,7 +115,7 @@
     },
     {
       "source": "TechCrunch AI",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
@@ -168,20 +186,29 @@
       "reason": "No relevant keywords"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "published": "Wed, 16 Dec 2026 20:40:00 +0000",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "Data Center Dynamics",
+      "title": "Sangrix enters into $36.3m in securities purchase agreements to fund AI pivot",
+      "link": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/",
+      "published": "Fri, 18 Dec 2026 10:33:08 +0000",
+      "summary": "Former cryptominer says proceeds will be used to purchase GPUs",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "published": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "source": "Data Center Dynamics",
+      "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore",
+      "link": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/",
+      "published": "Fri, 18 Dec 2026 10:31:09 +0000",
+      "summary": "Preferred equity commitment to be drawn in stages for US expansion",
+      "relevant": "True",
+      "reason": "Infrastructure mention"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: The new economics of AI infrastructure",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-new-economics-of-ai-infrastructure/",
+      "published": "Fri, 18 Dec 2026 08:00:00 +0000",
+      "summary": "Rethinking how AI infrastructure delivers value at scale",
       "relevant": "False",
       "reason": "No relevant keywords"
     },
@@ -337,33 +364,6 @@
       "summary": "Brings total raised by the company to £56.3m",
       "relevant": "False",
       "reason": "No relevant keywords"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Plans filed for 45MW data center in Chicago, Illinois",
-      "link": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/",
-      "published": "Thu, 17 Dec 2026 12:30:47 +0000",
-      "summary": "Site once earmarked for development by Equinix",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Samsung to support KDDI's AI-RAN adoption across Japan",
-      "link": "https://www.datacenterdynamics.com/en/news/samsung-to-support-kddis-ai-ran-adoption-across-japan/",
-      "published": "Thu, 17 Dec 2026 12:26:00 +0000",
-      "summary": "Commercial deployment set to begin next year",
-      "relevant": "False",
-      "reason": "No relevant keywords"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
-      "link": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/",
-      "published": "Thu, 17 Dec 2026 12:20:30 +0000",
-      "summary": "Will see the company deploy its FlexConnect technology across the utility’s footprint",
-      "relevant": "True",
-      "reason": "Infrastructure mention"
     },
     {
       "source": "Utility Dive",
